@@ -5,14 +5,21 @@ import Header from './components/Header';
 export default function App() {
   const [todos, setTodos] = useState([]);
   const [newTodo, setNewTodo] = useState('');
+  const [categories, setCategories] = useState([]);
 
   useEffect(() => {
     loadTodos();
+    loadCategories();
   }, []);
 
   async function loadTodos() {
     const allTodos = await db.todos.toArray();
     setTodos(allTodos);
+  }
+
+  async function loadCategories() {
+    const categories = await db.categories.toArray();
+    setCategories(categories);
   }
 
   async function addTodo(e) {
@@ -64,6 +71,22 @@ export default function App() {
               <div>
                 <button onClick={() => toggleTodo(todo.id)}>✔</button>
                 <button onClick={() => deleteTodo(todo.id)}>🗑</button>
+              </div>
+            </li>
+          ))}
+        </ul>
+
+        <ul>
+          {categories.map((category) => (
+            <li key={category.id}>
+              <div
+                className="text-2xl"
+                style={{
+                  'border-bottom': '2px solid',
+                  'border-color': category.color,
+                }}
+              >
+                <span className="bg-amber-500">{category.name}</span>
               </div>
             </li>
           ))}
