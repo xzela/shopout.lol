@@ -76,21 +76,25 @@ export default function App() {
           ))}
         </ul>
 
-        <ul>
-          {categories.map((category) => (
-            <li key={category.id}>
-              <div
-                className="text-2xl"
+        {categories.map((category) => (
+          <div key={category.id} className="m-0 bg-white p-0">
+            <div
+              className={`m-0 border-b-2 pb-0 text-2xl`}
+              style={{
+                borderBottomColor: category.color,
+              }}
+            >
+              <span
+                className="m-0 rounded-tl-lg rounded-tr-lg px-1 text-zinc-700"
                 style={{
-                  'border-bottom': '2px solid',
-                  'border-color': category.color,
+                  backgroundColor: category.color,
                 }}
               >
-                <span className="bg-amber-500">{category.name}</span>
-              </div>
-            </li>
-          ))}
-        </ul>
+                {category.name}
+              </span>
+            </div>
+          </div>
+        ))}
       </div>
     </div>
   );

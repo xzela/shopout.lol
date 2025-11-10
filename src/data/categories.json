@@ -2,116 +2,116 @@
   {
     "id": 1,
     "name": "Body & Health",
-    "color": "#4CAF50"
+    "color": "#A5D6A7"
   },
   {
     "id": 2,
     "name": "Bakery & Bread",
-    "color": "#D4A574"
+    "color": "#FFCC80"
   },
   {
     "id": 3,
     "name": "Baking & Cooking",
-    "color": "#FF9800"
+    "color": "#FFB74D"
   },
   {
     "id": 4,
     "name": "Bath & Body",
-    "color": "#9C27B0"
+    "color": "#CE93D8"
   },
   {
     "id": 5,
     "name": "Beans & Grains",
-    "color": "#8D6E63"
+    "color": "#BCAAA4"
   },
   {
     "id": 6,
     "name": "Beverages",
-    "color": "#00BCD4"
+    "color": "#80DEEA"
   },
   {
     "id": 7,
     "name": "Breakfast & Cereal",
-    "color": "#FFC107"
+    "color": "#FFF59D"
   },
   {
     "id": 8,
     "name": "Canned",
-    "color": "#9E9E9E"
+    "color": "#E0E0E0"
   },
   {
     "id": 9,
     "name": "Condiments",
-    "color": "#E91E63"
+    "color": "#F48FB1"
   },
   {
     "id": 10,
     "name": "Dairy",
-    "color": "#FFEB3B"
+    "color": "#FFEB9C"
   },
   {
     "id": 11,
     "name": "Deli",
-    "color": "#F44336"
+    "color": "#EF9A9A"
   },
   {
     "id": 12,
     "name": "Frozen Foods",
-    "color": "#03A9F4"
+    "color": "#81D4FA"
   },
   {
     "id": 13,
     "name": "Herbs & Spices",
-    "color": "#66BB6A"
+    "color": "#C5E1A5"
   },
   {
     "id": 14,
     "name": "Household",
-    "color": "#607D8B"
+    "color": "#B0BEC5"
   },
   {
     "id": 15,
     "name": "Kitchen & Dining",
-    "color": "#795548"
+    "color": "#D7CCC8"
   },
   {
     "id": 16,
     "name": "Meat",
-    "color": "#D32F2F"
+    "color": "#FFCDD2"
   },
   {
     "id": 17,
     "name": "Office & Stationery",
-    "color": "#3F51B5"
+    "color": "#9FA8DA"
   },
   {
     "id": 18,
     "name": "Pasta & Noodles",
-    "color": "#FFD54F"
+    "color": "#FFF9C4"
   },
   {
     "id": 19,
     "name": "Pets",
-    "color": "#FF5722"
+    "color": "#FFAB91"
   },
   {
     "id": 21,
     "name": "Produce",
-    "color": "#8BC34A"
+    "color": "#AED581"
   },
   {
     "id": 22,
     "name": "Seafood",
-    "color": "#2196F3"
+    "color": "#90CAF9"
   },
   {
     "id": 23,
     "name": "Snacks",
-    "color": "#FF6F00"
+    "color": "#FFCC80"
   },
   {
     "id": 24,
     "name": "Wine, Beer & Liquor",
-    "color": "#673AB7"
+    "color": "#B39DDB"
   }
 ]
